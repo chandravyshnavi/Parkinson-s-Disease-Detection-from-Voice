@@ -1,0 +1,24 @@
+
+# Numerical computing and data processing
+numpy
+pandas
+scipy
+
+# Machine learning
+scikit-learn
+
+# Audio processing
+librosa
+soundfile
+praat-parselmouth
+
+# Data visualisation
+matplotlib
+seaborn
+
+# Jupyter notebook environment
+jupyter
+ipykernel
+
+# Excel file support
+openpyxl
